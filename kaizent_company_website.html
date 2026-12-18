@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KAIZENT is an independent project exploring crypto trading tools, AI-assisted market analytics, and Web3 technology.">
+  <meta name="theme-color" content="#0b1220">
+  <title>KAIZENT — Crypto Trading & AI Analytics</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#15243a;--ink:#eef4ff;--muted:#a8b6ca;--line:rgba(194,211,236,.15);--cyan:#58d6df;--blue:#6b91ff;--lime:#b8edb1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.35rem;font-weight:850;letter-spacing:.14em}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:28px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--ink)}
+    .pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(88,214,223,.32);border-radius:999px;padding:7px 13px;color:#c6f7f5;font-size:.78rem;letter-spacing:.04em;background:rgba(88,214,223,.07)}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+    .hero{padding:100px 0 84px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:560px;height:560px;right:-100px;top:-170px;background:radial-gradient(circle,rgba(65,143,255,.2),transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative}
+    h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.02;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(100deg,var(--ink),var(--cyan) 72%,#9aaeff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;padding:12px 18px;border-radius:12px;font-weight:700;border:1px solid var(--line)}.primary{background:linear-gradient(110deg,#5bd7df,#8db6ff);color:#07111e;border:0}.secondary{color:var(--ink);background:rgba(255,255,255,.03)}
+    .visual{border:1px solid var(--line);background:linear-gradient(145deg,rgba(26,44,68,.95),rgba(13,24,41,.9));border-radius:26px;padding:24px;box-shadow:0 30px 90px rgba(0,0,0,.28)}
+    .visual-top{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}.chart{height:190px;margin:24px 0 18px;position:relative;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0 46px,rgba(255,255,255,.055) 47px 48px)}
+    .chart svg{width:100%;height:100%;overflow:visible}.metric-row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.metric{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:13px}.metric small{color:var(--muted)}.metric strong{display:block;font-size:1.05rem;margin-top:3px}
+    section{padding:76px 0;border-top:1px solid var(--line)}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.12;margin:12px 0 16px}.section-intro{color:var(--muted);max-width:720px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:var(--cyan);background:rgba(88,214,223,.1);font-size:1.25rem}.card h3{margin:17px 0 8px}.card p{color:var(--muted);margin:0;font-size:.95rem}
+    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}.principles{display:grid;gap:12px}.principle{display:flex;gap:14px;padding:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}.check{color:var(--lime);font-weight:900}
+    .notice{border:1px solid rgba(255,211,128,.25);background:rgba(255,190,80,.06);color:#e8d7b6;border-radius:14px;padding:16px;font-size:.9rem;margin-top:24px}
+    footer{padding:32px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+    @media(max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.hero{padding:72px 0}.visual{max-width:560px}.cards{grid-template-columns:1fr}.navlinks{gap:14px}.navlinks a:nth-child(2){display:none}}
+    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}nav{height:64px}.navlinks{font-size:.82rem}.brand{font-size:1.1rem}.hero{padding:58px 0}.visual{padding:17px}.metric-row{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="brand" href="#home" aria-label="KAIZENT home">KAI<span>ZENT</span>.</a>
+    <div class="navlinks"><a href="#focus">Focus</a><a href="#approach">Approach</a><a href="#about">About</a></div>
+  </nav></div>
+</header>
+<main id="home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="pill"><i class="dot"></i> INDEPENDENT WEB3 PROJECT</div>
+        <h1>Clarity for a <span class="gradient">digital asset</span> world.</h1>
+        <p class="lead">KAIZENT explores crypto trading tools, AI-assisted market analytics, and Web3 technology — with a focus on clearer information, thoughtful decisions, and responsible experimentation.</p>
+        <div class="actions"><a class="btn primary" href="#focus">Explore our focus</a><a class="btn secondary" href="#about">About KAIZENT</a></div>
+      </div>
+      <div class="visual" aria-label="Decorative market analytics illustration">
+        <div class="visual-top"><span>MARKET INSIGHT / CONCEPT</span><span>KAIZENT</span></div>
+        <div class="chart">
+          <svg viewBox="0 0 440 190" role="img" aria-label="Abstract upward and downward market line">
+            <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#58d6df"/><stop offset="1" stop-color="#8aa7ff"/></linearGradient></defs>
+            <path d="M0 148 C25 140 34 112 58 124 S91 151 115 112 S150 91 173 107 S205 76 230 88 S264 113 287 72 S325 84 347 50 S389 65 440 18" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M0 148 C25 140 34 112 58 124 S91 151 115 112 S150 91 173 107 S205 76 230 88 S264 113 287 72 S325 84 347 50 S389 65 440 18 L440 190 L0 190Z" fill="url(#g)" opacity=".09"/>
+            <circle cx="440" cy="18" r="5" fill="#58d6df"/>
+          </svg>
+        </div>
+        <div class="metric-row"><div class="metric"><small>Research</small><strong>Market context</strong></div><div class="metric"><small>Technology</small><strong>Web3 tools</strong></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="focus"><div class="wrap">
+    <div class="eyebrow">What we explore</div><h2>Technology with a<br><span class="gradient">clearer perspective.</span></h2>
+    <p class="section-intro">Our project direction brings together market research and accessible technology. These are areas of exploration, not claims of regulated financial services or guaranteed trading performance.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">⌁</div><h3>Crypto Trading Tools</h3><p>Exploring practical interfaces and workflows that help users review digital-asset markets and organize their trading process.</p></article>
+      <article class="card"><div class="icon">✳</div><h3>AI-Assisted Analytics</h3><p>Investigating how analytical models can summarize market signals, surface context, and support human review.</p></article>
+      <article class="card"><div class="icon">◇</div><h3>Web3 & Wallet Technology</h3><p>Learning about blockchain ecosystems, wallet connectivity, and decentralized application experiences.</p></article>
+    </div>
+  </div></section>
+
+  <section id="approach"><div class="wrap about">
+    <div><div class="eyebrow">Our approach</div><h2>Progress through<br><span class="gradient">continuous improvement.</span></h2></div>
+    <div class="principles">
+      <div class="principle"><span class="check">✓</span><div><strong>Research first</strong><br><span style="color:var(--muted)">Understand the data and its limitations before drawing conclusions.</span></div></div>
+      <div class="principle"><span class="check">✓</span><div><strong>Human judgment</strong><br><span style="color:var(--muted)">Use technology as decision support, not as a substitute for independent judgment.</span></div></div>
+      <div class="principle"><span class="check">✓</span><div><strong>Responsible experimentation</strong><br><span style="color:var(--muted)">Prioritize security, transparency, and careful testing as ideas develop.</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap">
+    <div class="eyebrow">About the project</div><h2>Meet KAIZENT.</h2>
+    <p class="section-intro">KAIZENT is an independent personal project focused on exploring crypto trading technology, AI-assisted analytics, and the evolving Web3 ecosystem. The name reflects a commitment to continuous learning and improvement.</p>
+    <div class="notice"><strong>Important notice:</strong> KAIZENT is an independent project. This website does not represent a bank, broker, exchange, investment adviser, or official partner of any wallet or blockchain provider. Content is for general information and technology exploration only. Digital assets are volatile and involve risk.</div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> KAIZENT. All rights reserved.</span><span>Independent Crypto Trading & AI Analytics Project</span></div></footer>
+</body>
+</html>
